@@ -1,0 +1,36 @@
+[
+  {
+    "id": "ansible__ansible-59946@fbe8544",
+    "repo": "ansible/ansible",
+    "pr": 59946,
+    "path": "lib/ansible/utils/display.py",
+    "A": "fbe854460ed2d86dc2b677e28e2970a1f1df4b33",
+    "B": "167b9142b6033418ac46be85be82e1552a2af4d1",
+    "index": 0,
+    "A_sha256": "6d154506087c4819d8846a5b8f45c338bf9597c74af18934a29f4d81f1826d71",
+    "B_sha256": "2844d119cedc051e3facb919223be0d698ae28069f1bba6677e6d2e98676a15e"
+  },
+  {
+    "id": "python-telegram-bot__python-telegram-bot-3514@d5c0a5c",
+    "repo": "python-telegram-bot/python-telegram-bot",
+    "pr": 3514,
+    "path": "telegram/_utils/markup.py",
+    "A": "d5c0a5c041cf9a9d550a00eb263b77706348d244",
+    "B": "61671a68c3e08b465e4a2b42f2333604457d0e95",
+    "index": 0,
+    "A_sha256": "0c18bb222e723191ec65397736c50de22b32a73a055e6a2cc77b594842fc266b",
+    "B_sha256": "e0c7be1d553171138a38a56ee91bbd23991b733162c8b256f1bf07be39c485ec"
+  },
+  {
+    "id": "skypilot-org__skypilot-1489@1430d74",
+    "repo": "skypilot-org/skypilot",
+    "pr": 1489,
+    "path": "sky/skylet/providers/aws/config_v2.py",
+    "A": "1430d74694d9f9dea952328b6b74c77586d128b2",
+    "B": "47ac24e66714ba87219555d397930134c68bec4f",
+    "index": 2,
+    "A_sha256": "fa79368159891ce04e09b1ae713b2ef5cbe9162865efef94d6980a9ddf546f03",
+    "B_sha256": "a991a30ef8f50757f880a09bd80fb849e5d3f5389871867081f3d36ff1dad200",
+    "B_path": "sky/skylet/providers/aws/config.py"
+  }
+]

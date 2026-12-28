@@ -1,0 +1,6 @@
+cache/
+agent-results/
+__pycache__/
+.env*
+*.log
+.venv/

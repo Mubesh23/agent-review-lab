@@ -1,0 +1,206 @@
+[
+  {
+    "case": "display",
+    "state": "original",
+    "repeat": 1,
+    "checks": [
+      "wrong output",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "display",
+    "state": "original",
+    "repeat": 2,
+    "checks": [
+      "wrong output",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "display",
+    "state": "fixed",
+    "repeat": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "display",
+    "state": "fixed",
+    "repeat": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "display",
+    "state": "open",
+    "repeat": 1,
+    "checks": [
+      "wrong output",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "display",
+    "state": "open",
+    "repeat": 2,
+    "checks": [
+      "wrong output",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "original",
+    "repeat": 1,
+    "checks": [
+      "TypeError",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "original",
+    "repeat": 2,
+    "checks": [
+      "TypeError",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "fixed",
+    "repeat": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "fixed",
+    "repeat": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "open",
+    "repeat": 1,
+    "checks": [
+      "TypeError",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "keyboard",
+    "state": "open",
+    "repeat": 2,
+    "checks": [
+      "TypeError",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "original",
+    "repeat": 1,
+    "checks": [
+      "NameError",
+      "pass",
+      "NameError"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "original",
+    "repeat": 2,
+    "checks": [
+      "NameError",
+      "pass",
+      "NameError"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "fixed",
+    "repeat": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "fixed",
+    "repeat": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "open",
+    "repeat": 1,
+    "checks": [
+      "NameError",
+      "pass",
+      "NameError"
+    ]
+  },
+  {
+    "case": "profile",
+    "state": "open",
+    "repeat": 2,
+    "checks": [
+      "NameError",
+      "pass",
+      "NameError"
+    ]
+  }
+]
